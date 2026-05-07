@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NETFLIX</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="site-logo">NETFLIX</h1>
+      <nav class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#">홈</a></li>
+          <li><a href="#">시리즈</a></li>
+          <li><a href="#">영화</a></li>
+          <li><a href="#">NEW! 요즘 대세</a></li>
+          <li><a href="#">내가 찜한 콘텐츠</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-search">🔍</button>
+        <button class="btn-profile">내 프로필 ▾</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 히어로 배너 -->
+    <section class="hero-banner">
+      <img
+        class="hero-bg-image"
+        src="https://picsum.photos/seed/squidgame/1600/900"
+        alt="오징어 게임 배경"
+      />
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-badge">#1 오늘 대한민국의 TOP 콘텐츠</p>
+        <h2 class="hero-title">오징어 게임</h2>
+        <p class="hero-description">
+          빚에 짓눌린 사람들이 456억 원의 상금을 걸고 의문의 서바이벌에 초대된다.
+          목숨을 건 게임이 시작된다.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-play">▶ 재생</button>
+          <button class="btn-info">ℹ 상세 정보</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 콘텐츠 섹션 1: 지금 뜨는 콘텐츠 -->
+    <section class="content-section">
+      <h3 class="section-title">지금 뜨는 콘텐츠</h3>
+      <ul class="card-list">
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/drama1/400/225" alt="오징어 게임" />
+          <div class="card-info">
+            <p class="card-title">오징어 게임</p>
+            <p class="card-meta">2021 · 드라마 · 시즌 2</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/drama2/400/225" alt="더 글로리" />
+          <div class="card-info">
+            <p class="card-title">더 글로리</p>
+            <p class="card-meta">2022 · 드라마 · 시즌 2</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/drama3/400/225" alt="스위트홈" />
+          <div class="card-info">
+            <p class="card-title">스위트홈</p>
+            <p class="card-meta">2020 · 공포/스릴러 · 시즌 3</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/drama4/400/225" alt="킹덤" />
+          <div class="card-info">
+            <p class="card-title">킹덤</p>
+            <p class="card-meta">2019 · 시대극 · 시즌 2</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/drama5/400/225" alt="마스크걸" />
+          <div class="card-info">
+            <p class="card-title">마스크걸</p>
+            <p class="card-meta">2023 · 드라마 · 미니시리즈</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 콘텐츠 섹션 2: 내가 찜한 콘텐츠 -->
+    <section class="content-section">
+      <h3 class="section-title">내가 찜한 콘텐츠</h3>
+      <ul class="card-list">
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/action1/400/225" alt="종이의 집" />
+          <div class="card-info">
+            <p class="card-title">종이의 집: 공동경제구역</p>
+            <p class="card-meta">2022 · 액션/스릴러</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/action2/400/225" alt="지옥" />
+          <div class="card-info">
+            <p class="card-title">지옥</p>
+            <p class="card-meta">2021 · 공포/스릴러 · 시즌 2</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/action3/400/225" alt="D.P." />
+          <div class="card-info">
+            <p class="card-title">D.P.</p>
+            <p class="card-meta">2021 · 드라마 · 시즌 2</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/action4/400/225" alt="소년심판" />
+          <div class="card-info">
+            <p class="card-title">소년심판</p>
+            <p class="card-meta">2022 · 드라마 · 미니시리즈</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 콘텐츠 섹션 3: 넷플릭스 오리지널 영화 -->
+    <section class="content-section">
+      <h3 class="section-title">넷플릭스 오리지널 영화</h3>
+      <ul class="card-list">
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/movie1/400/225" alt="카터" />
+          <div class="card-info">
+            <p class="card-title">카터</p>
+            <p class="card-meta">2022 · 액션 · 영화</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/movie2/400/225" alt="승리호" />
+          <div class="card-info">
+            <p class="card-title">승리호</p>
+            <p class="card-meta">2021 · SF · 영화</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/movie3/400/225" alt="낙원의 밤" />
+          <div class="card-info">
+            <p class="card-title">낙원의 밤</p>
+            <p class="card-meta">2021 · 범죄/스릴러 · 영화</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/movie4/400/225" alt="길복순" />
+          <div class="card-info">
+            <p class="card-title">길복순</p>
+            <p class="card-meta">2023 · 액션 · 영화</p>
+          </div>
+        </li>
+        <li class="content-card">
+          <img class="card-thumbnail" src="https://picsum.photos/seed/movie5/400/225" alt="정이" />
+          <div class="card-info">
+            <p class="card-title">정이</p>
+            <p class="card-meta">2023 · SF · 영화</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-contact">궁금한 점이 있으신가요? 문의전화: 02-3019-5400</p>
+      <nav class="footer-links">
+        <ul class="footer-link-list">
+          <li><a href="#">자주 묻는 질문</a></li>
+          <li><a href="#">고객 센터</a></li>
+          <li><a href="#">계정</a></li>
+          <li><a href="#">미디어 센터</a></li>
+          <li><a href="#">투자 정보</a></li>
+          <li><a href="#">입사 정보</a></li>
+          <li><a href="#">법적 고지</a></li>
+          <li><a href="#">개인정보</a></li>
+          <li><a href="#">쿠키 설정</a></li>
+          <li><a href="#">회사 정보</a></li>
+          <li><a href="#">연락처</a></li>
+          <li><a href="#">속도 테스트</a></li>
+        </ul>
+      </nav>
+      <p class="footer-copyright">© 2024 Netflix, Inc.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
